@@ -13,7 +13,8 @@ Course 2 (Programming Foundations for QA Automation, TypeScript & Git), independ
 
 ## Install and run
 
-Node.js used: **v22.24.0** (any current LTS works). No manual steps, no network at test time.
+Node.js 20 or newer (the `engines` field in `package.json` enforces it). The suite was run on
+v22.24.0. No manual steps, no network at test time.
 
 ```bash
 npm install

@@ -4,6 +4,9 @@
   "private": true,
   "type": "module",
   "description": "CartGuard pricing engine and Vitest component test suite for Nile Gadgets (Course 2 independent project).",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
