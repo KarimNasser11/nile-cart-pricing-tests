@@ -50,6 +50,7 @@ no real `.env` file is needed or committed.
 | `tests/order.test.ts` | R6, R7, R8 and R11 |
 | `tests/config.test.ts` | R9 |
 | `tests/async.test.ts` | R10 |
+| `package.json` | `test` and `typecheck` scripts, dev dependencies, and the `engines` field that declares Node.js 20 or newer |
 
 ## Requirement to test traceability
 
