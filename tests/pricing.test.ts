@@ -78,6 +78,13 @@ describe('R2 subtotal', () => {
     expect(subtotal([aMouse(), aKeyboard()])).toBe(1100);
   });
 
+  test('adds line totals without floating point drift', () => {
+    // 0.10 + 0.20 is 0.30000000000000004 in binary floating point, so the subtotal must be 0.30
+    const tenPiastres = aCartItem({ unitPrice: 0.1, quantity: 1 });
+    const twentyPiastres = aCartItem({ unitPrice: 0.2, quantity: 1 });
+    expect(subtotal([tenPiastres, twentyPiastres])).toBe(0.3);
+  });
+
   test('rounds the total to 2 decimals after adding', () => {
     // 1.01 + 1.01 = 2.02
     const first = aCartItem({ unitPrice: 1.005, quantity: 1 });
