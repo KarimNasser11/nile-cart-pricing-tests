@@ -13,7 +13,8 @@ Course 2 (Programming Foundations for QA Automation, TypeScript & Git), independ
 
 ## Install and run
 
-Node.js used: **v22.24.0** (any current LTS works). No manual steps, no network at test time.
+Node.js 20 or newer (the `engines` field in `package.json` enforces it). The suite was run on
+v22.24.0. No manual steps, no network at test time.
 
 ```bash
 npm install
@@ -49,6 +50,7 @@ no real `.env` file is needed or committed.
 | `tests/order.test.ts` | R6, R7, R8 and R11 |
 | `tests/config.test.ts` | R9 |
 | `tests/async.test.ts` | R10 |
+| `package.json` | `test` and `typecheck` scripts, dev dependencies, and the `engines` field that declares Node.js 20 or newer |
 
 ## Requirement to test traceability
 
